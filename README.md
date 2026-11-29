@@ -116,3 +116,11 @@ Operating System| Android 16
 Disclaimer
 
 This is an experimental method based on my personal observations. Results may differ between devices and software versions. Background restrictions do not necessarily disable device-management services, and some settings may be controlled by the device administrator.
+
+---
+
+Screenshots
+
+![Lock Screen](screenshots/lock_screen.png)
+
+![Home Screen](screenshots/home_screen.png)
