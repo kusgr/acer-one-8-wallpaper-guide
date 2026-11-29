@@ -1,0 +1,1 @@
+# acer-one-8-wallpaper-guide
